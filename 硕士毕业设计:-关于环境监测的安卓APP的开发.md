@@ -20,7 +20,7 @@
 
 - 服务端整体架构图
 
-![服务端整体架构图](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/service%20architecture.png)
+![服务端整体架构图](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/service_architecture.png)
 
 - MySQL数据存储字段
 
