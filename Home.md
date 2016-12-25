@@ -10,8 +10,30 @@
 
 ### 作品展示:
 
-(https://github.com/S-Serena0523/Mp3IoTService/tree/master/images)
+[作品实体展示照片](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image1.png)
 
+
+[数据流向图](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image4.PNG)
+
+
+[服务端整体架构图](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/service%20architecture.png)
+
+[MySQL数据存储字段](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image14.png)
+
+[安卓APP图标展示](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image19.png)
+
+[安卓APP的UI展示](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image20.png)
+
+[实时数据展示](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image21.png)
+
+[http方法上传数据至云端数据库](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image22.png)
+
+[实时数据曲线图展示 (起始时间)](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image25.png)
+
+[实时数据曲线图展示 (时间在增长)](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image24.png)
+
+
+[实时数据曲线图展示 (时间继续延长)](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image23.png)
 ###Source code:
 
 Server-side: [https://github.com/S-Serena0523/Mp3IoTService]()
