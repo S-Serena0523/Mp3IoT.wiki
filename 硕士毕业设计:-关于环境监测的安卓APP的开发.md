@@ -1,5 +1,5 @@
 ### 项目主题:
-本项目是一个基于C/S架构的关于环境监测的安卓APP. 包括硬件与软件两大模块. 主要用来监测和收集实时环境参数(比如温度与地理坐标), 将实时数据显示在移动设备上, 并上传于云端. 实现了硬件接口和移动设备的通信和移动设备与云端数据的交互.
+本项目是一个基于C/S架构的关于实时环境监测的安卓APP.主要针对极地环境中的用户们在可能没有网络的情况下依旧能够获取实时环境参数，了解当下气候状况。该APP包括硬件与软件两大模块. 主要用来监测和收集实时环境参数(比如温度与地理坐标), 将实时数据显示在移动设备上, 并上传于云端. 实现了硬件接口和移动设备的通信和移动设备与云端数据的交互.
 
 ### 项目内容: 
 * 采用谷歌android的USB accessory接口实时读取传感器数据
@@ -38,9 +38,9 @@
 
 ![实时数据展示](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image21.png)
 
-- http方法上传数据至云端数据库
+- 实时环境数据上传至云端数据库（阿里云）
 
-![http方法上传数据至云端数据库](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image22.png)
+![实时环境数据上传至云端数据库（阿里云）](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image22.png)
 
 - 实时数据曲线图展示 (起始时间)
 
@@ -54,7 +54,7 @@
 
 ![实时数据曲线图展示 (时间继续延长)](https://raw.githubusercontent.com/S-Serena0523/Mp3IoTService/master/images/image23.png)
 
-### Source code:
+### 源码:
 
 
 [Server-side](https://github.com/S-Serena0523/Mp3IoTService)
